@@ -2,21 +2,7 @@
 
 ## [Git](https://github.com/blakmer/recruting-questions/wiki/Git)
 
-**JS**
-
-* Типы данных
-* const let var
-* null vs undefined
-* === vs ==
-* почему сравнение двух объектов дает false
-* func expression vs declaration
-* что такое IIFE Immediately Invoked Function Expression (самовызвающаяся функция)
-* что такое NFE 
-* что такое чистая функция
-* что такое каррирование
-* Разница между синхронными и асинхронными функциями
-* Цепочка промисов. Какие методы бывают, какие когда выполняются?
-* Статические методы Promise
+## [Java Script](https://github.com/blakmer/recruting-questions/wiki/Java-Script)
 
 **Browser**
 
