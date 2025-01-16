@@ -1,7 +1,7 @@
 - span vs div?
 > инлайновый и блочный элемент. Различаются свойством display. 
 - типы display?
-> none, inline, block, table, flex, grid ...
+> none, inline, block, table, flex, grid etc
 - Разница между display: none и visibility: hidden?
 > visibility: hidden скрывает содержимое тега, но оставляет элемент в обычном потоке страницы таким образом, что он по-прежнему занимает место. display: none полностью удаляет элемент из документа. Он не занимает места, хотя всё ещё находится в исходном HTML-коде.
 - flex vs grid?
@@ -14,3 +14,10 @@
 > lazy-load, сжатие изображений, использование WebP
 - Разница между svg и canvas?
 > svg - специфичные элементы. canvas - холст для рисования.
+- что такое вендорные префиксы в css?
+> moz webkit etc
+- псевдоклассы и псевдоэлементы css
+> псевдоклассы (active, focus, visited etc) псевдоэлементы (before after first-line first-letter)
+- Для чего используется псевдокласс :invalid?
+> валидация поля input
+
