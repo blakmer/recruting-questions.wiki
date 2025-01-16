@@ -1,11 +1,6 @@
 ## [HTML & CSS](https://github.com/blakmer/recruting-questions/wiki/HTML-&-CSS)
 
-
-**GIT**
-
-* состояния файлов в гите
-* чем pull отличается от fetch
-* для чего нужен cherry-pick
+## [Git](https://github.com/blakmer/recruting-questions/wiki/Git)
 
 **JS**
 
