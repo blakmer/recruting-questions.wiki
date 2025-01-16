@@ -4,11 +4,7 @@
 
 ## [Java Script](https://github.com/blakmer/recruting-questions/wiki/Java-Script)
 
-**Browser**
-
-* DOM vs BOM
-* Всплытие и погружение событий
-* Разница между coockie SeesionStorage LocalStorage
+## [Browser](https://github.com/blakmer/recruting-questions/wiki/Browser)
 
 **TS**
 
