@@ -1,12 +1,7 @@
 # Вопросы к собеседованиям
 
-**HTML CSS**
+1. [HTML & CSS](https://github.com/blakmer/recruting-questions/wiki/HTML-&-CSS)
 
-* span vs div
-* flex vs grid
-* за что отвечает свойство box-sizing
-* для чего нужны data атрибуты
-* способы оптимизации загрузки изображений
 
 **GIT**
 
