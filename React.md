@@ -6,6 +6,8 @@
 > бла бла бла
 * Способы мемоизации в реакте?
 > memo useMemo useCallback
+* Что такое React Reconciliation?
+> бла бла бла
 * Что такое react.lazy и react.suspense?
 > ленивая загрузка. 
 * Чем отличается CSR vs SSR
