@@ -8,14 +8,6 @@
 
 ## [TypeScript](https://github.com/blakmer/recruting-questions/wiki/TypeScript)
 
-**React**
-
-* Что такое React?
-* Является ли реакт реактивным?
-* Преимущества и недостатки хуков?
-* Способы мемоизации в реакте?
-* Что такое react.lazy и react.suspense?
-* Чем отличается  CSR vs SSR
-* SSG vs SSR vs ISR
+## [React](https://github.com/blakmer/recruting-questions/wiki/React)
 
 
