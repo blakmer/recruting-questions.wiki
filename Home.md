@@ -6,12 +6,7 @@
 
 ## [Browser](https://github.com/blakmer/recruting-questions/wiki/Browser)
 
-**TS**
-
-* интерфейс vs тип
-* что такое обобщение
-* что такое декораторы
-* есть ли перегрузка функций
+## [TypeScript](https://github.com/blakmer/recruting-questions/wiki/TypeScript)
 
 **React**
 
