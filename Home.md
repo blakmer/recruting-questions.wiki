@@ -10,4 +10,6 @@
 
 ## [React](https://github.com/blakmer/recruting-questions/wiki/React)
 
+## [Soft skills](https://github.com/blakmer/recruting-questions/wiki/Soft-skills)
+
 
